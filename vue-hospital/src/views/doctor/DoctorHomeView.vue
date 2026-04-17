@@ -5,7 +5,7 @@
         <div class="brand-badge">D</div>
         <div>
           <div>医生中心</div>
-          <div style="font-size: 12px; color: #64748b">我的排班 / 今日就诊</div>
+          <div style="font-size: 12px; color: #64748b">工作台</div>
         </div>
       </div>
       <div style="display: flex; gap: 12px; align-items: center">
@@ -17,7 +17,7 @@
     <main class="page-main">
       <el-card class="glass-card group-card" shadow="never">
         <template #header>
-          <div class="card-title">我的档案</div>
+          <div class="card-title">档案</div>
         </template>
 
         <el-descriptions :column="2" border>
@@ -32,10 +32,10 @@
 
       <el-card class="glass-card" shadow="never" style="margin-top: 24px">
         <template #header>
-          <div class="card-title">排班列表</div>
+          <div class="card-title">排班</div>
         </template>
 
-        <el-table :data="schedules" size="small" empty-text="暂无排班" class="compact-table">
+        <el-table :data="schedules" size="small" empty-text="暂无数据" class="compact-table">
           <el-table-column prop="workDate" label="日期" width="110" />
           <el-table-column prop="timeSlot" label="时段" width="80" align="center" />
           <el-table-column prop="maxPatients" label="号源" width="70" align="right" />
@@ -44,10 +44,10 @@
 
       <el-card class="glass-card" shadow="never" style="margin-top: 24px">
         <template #header>
-          <div class="card-title">今日就诊列表</div>
+          <div class="card-title">就诊</div>
         </template>
 
-        <el-table :data="todayAppointmentsWithPatientName" size="small" empty-text="暂无待就诊患者" class="compact-table">
+        <el-table :data="todayAppointmentsWithPatientName" size="small" empty-text="暂无数据" class="compact-table">
           <el-table-column label="患者信息" min-width="220">
             <template #default="{ row }">
               <div class="compact-person-cell">

@@ -4,13 +4,13 @@
       <div class="brand" style="margin-bottom: 28px">
         <div class="brand-badge">H</div>
         <div>
-          <div style="font-size: 18px">Hospital Appointment System</div>
-          <div style="font-size: 12px; color: #64748b">Spring Boot + Vue 3</div>
+          <div style="font-size: 18px">医院预约挂号系统</div>
+          <div style="font-size: 12px; color: #64748b">在线预约</div>
         </div>
       </div>
       <h1 class="hero-title">医院预约挂号系统</h1>
       <p class="hero-desc">
-        支持患者、医生、管理员的基础预约挂号系统。
+        在线预约挂号平台。
       </p>
     </section>
 

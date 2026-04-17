@@ -5,7 +5,7 @@
         <div class="brand-badge">P</div>
         <div>
           <div>预约中心</div>
-          <div style="font-size: 12px; color: #64748b">预约挂号 / 我的预约</div>
+          <div style="font-size: 12px; color: #64748b">预约</div>
         </div>
       </div>
       <div style="display: flex; gap: 12px; align-items: center">
@@ -19,10 +19,10 @@
         <template #header>
           <div style="display: flex; justify-content: space-between; align-items: center">
             <div>
-              <div class="card-title">预约列表</div>
+              <div class="card-title">预约</div>
               <div class="card-subtitle">按日期、科室和医生查看号源</div>
             </div>
-            <el-tag type="info">接口联调中</el-tag>
+            <el-tag type="info">运行中</el-tag>
           </div>
         </template>
 
@@ -74,7 +74,7 @@
               <template #header>
                 <div style="font-weight: 700">医生列表</div>
               </template>
-              <el-table :data="doctors" size="small" highlight-current-row class="compact-table" @row-click="selectDoctor">
+              <el-table :data="doctors" size="small" highlight-current-row class="compact-table" @row-click="selectDoctor" empty-text="暂无数据">
                 <el-table-column label="姓名" min-width="120">
                   <template #default="{ row }">
                     {{ row.doctorName || row.displayName || row.username || row.realName || `医生#${row.id}` }}
@@ -91,7 +91,7 @@
                 <div style="font-weight: 700">排班与号源</div>
               </template>
 
-              <el-table :data="schedules" size="small" @row-click="selectSchedule" highlight-current-row class="compact-table">
+              <el-table :data="schedules" size="small" @row-click="selectSchedule" highlight-current-row class="compact-table" empty-text="暂无数据">
                 <el-table-column label="日期" width="110">
                   <template #default="{ row }">
                     {{ row.workDate }}
@@ -134,7 +134,7 @@
           <template #header>
             <div style="font-weight: 700">我的预约</div>
           </template>
-          <el-table :data="myAppointmentsWithDoctorInfo" border empty-text="暂无预约数据" class="compact-table">
+          <el-table :data="myAppointmentsWithDoctorInfo" border empty-text="暂无数据" class="compact-table">
             <el-table-column label="医生信息" min-width="220">
               <template #default="{ row }">
                 <div class="compact-person-cell">

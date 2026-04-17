@@ -5,7 +5,7 @@
         <div class="brand-badge">A</div>
         <div>
           <div>管理员后台</div>
-          <div style="font-size: 12px; color: #64748b">科室 / 医生 / 排班 / 预约 / 统计</div>
+          <div style="font-size: 12px; color: #64748b">管理</div>
         </div>
       </div>
       <div style="display: flex; gap: 12px; align-items: center">
@@ -19,8 +19,8 @@
         <template #header>
           <div style="display: flex; justify-content: space-between; align-items: center">
             <div>
-              <div style="font-weight: 700">管理员后台页面</div>
-              <div style="font-size: 12px; color: #64748b; margin-top: 4px">维护科室、医生、排班与预约</div>
+              <div style="font-weight: 700">管理中心</div>
+              <div style="font-size: 12px; color: #64748b; margin-top: 4px">管理</div>
             </div>
             <el-tag type="info">运行中</el-tag>
           </div>
